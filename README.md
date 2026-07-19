@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @strumy
-- 👀 I’m interested in Software development, PHP/Laravel, Python/Django, C#/.Net, SQL, React, Hadoop and Cloud Computing
-- 💞️ I’m looking to collaborate on React, AI, Hadoop and Cloud Computing
+- 👀 I’m interested in Software development, PHP/Symfony, PHP/Laravel, Python/Django, C#/.Net, SQL, React, Hadoop and Cloud Deployment
+- 💞️ I’m looking to collaborate on PHP, React, AI, Hadoop and Cloud Computing
 - 📫 How to reach me: Drop me a line here > syedatasneemrumy@gmail.com
 
 <!---
