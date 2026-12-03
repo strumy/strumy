@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @strumy
 - 👀 I’m interested in Software development, PHP/Symfony, PHP/Laravel,  Java-Spring Boot, Python/Django, C#/.Net, SQL, React, Hadoop and Cloud Deployment
 - 💞️ I’m looking to collaborate on PHP, Java, Kotlin, Python, React, AI, Hadoop and Cloud Computing
-- 📫 How to reach me: Drop me a line here > st.rumy@web.de
 
 I am a Full Stack Software Engineer. I have 8+ years of experience designing, developing, and maintaining scalable, high-performance web applications and enterprise solutions. My expertise covers the full software development lifecycle—from requirements analysis and system design to development, deployment, optimization, and maintenance.
 
